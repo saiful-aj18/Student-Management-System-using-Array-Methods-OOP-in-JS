@@ -29,13 +29,13 @@ console.log(studentNames);
 
 console.log("-----------------------------------");
 
-// ii) .filter() marks > 70
+// ii).filter() marks > 70
 const highScorers = students.filter((student) => student.marks > 70);
 console.log("Students with Marks Above 70 (.filter):");
 highScorers.forEach((student) => console.log(student.getDetails()));
 
 console.log("-----------------------------------");
 
-// iii) .forEach() to print all students
+// iii).forEach() to print all students
 console.log("All Student Details (.forEach):");
 students.forEach((student) => console.log(student.getDetails()));
